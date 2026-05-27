@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Vigihdev\WpMetaTag;
+namespace VigihdevWP\MetaTag;
 
 use VigihdevWP\MetaTag\Contracts\{LinkInterface, SeoMetaInterface, TagAbleInterface};
 use Yiisoft\Html\Html;
