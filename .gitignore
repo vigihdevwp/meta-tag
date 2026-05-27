@@ -1,0 +1,18 @@
+# Composer
+.vscode
+.marscode
+.DS_Store
+.phpunit.result.cache
+.phpunit.cache
+local-dev
+vendor
+scripts
+storage
+/tests
+phpunit.xml
+composer.lock
+node_modules
+package-lock.json
+nodemon.json
+package.json
+.env
